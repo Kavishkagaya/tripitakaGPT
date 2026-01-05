@@ -1,5 +1,5 @@
 {
-  "name": "@repo/database",
+  "name": "@tripitaka-gpt/database",
   "version": "0.0.0",
   "private": true,
   "exports": {
@@ -15,14 +15,20 @@
     "generate": "drizzle-kit generate"
   },
   "dependencies": {
-    "drizzle-orm": "^0.30.0",
-    "postgres": "^3.4.0"
+    "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.45.1",
+    "pg": "^8.16.3",
+    "pgvector": "^0.1.8",
+    "postgres": "^3.4.0",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
-    "@repo/typescript-config": "workspace:*",
-    "@types/node": "^20.0.0",
     "@biomejs/biome": "^2.3.11",
-    "drizzle-kit": "^0.20.0",
+    "@tripitaka-gpt/typescript-config": "workspace:*",
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.16.0",
+    "drizzle-kit": "^0.31.8",
+    "tsx": "^4.21.0",
     "typescript": "^5.0.0"
   }
 }

@@ -12,11 +12,15 @@
     "check-types": "next typegen && tsc --noEmit"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^3.0.2",
+    "@ai-sdk/deepseek": "^2.0.2",
+    "@ai-sdk/google": "^3.0.2",
     "@ai-sdk/react": "^3.0.7",
+    "@gradio/client": "^2.0.1",
+    "@radix-ui/react-avatar": "^1.1.11",
+    "@radix-ui/react-scroll-area": "^1.2.10",
+    "@radix-ui/react-separator": "^1.1.8",
     "@radix-ui/react-slot": "^1.0.0",
-    "@repo/database": "workspace:*",
-    "@repo/ui": "workspace:*",
+    "@tripitaka-gpt/database": "workspace:*",
     "ai": "^6.0.7",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.0",
@@ -29,7 +33,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.3.11",
-    "@repo/typescript-config": "workspace:*",
+    "@tripitaka-gpt/typescript-config": "workspace:*",
     "@types/node": "^22.15.3",
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.2",
